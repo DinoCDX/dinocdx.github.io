@@ -32,18 +32,6 @@ Puts what you're doing on your Android phone into your Discord status: the music
 
 <br>
 
-<img align="right" src="https://dinocdx.github.io/GUMMM/icon.svg" width="72" alt="GUMMM icon">
-
-### GUMMM
-
-Godot Universal Mod Manager Mobile. Add mods to Godot 3 and 4 games on Android, with no PC. It patches the game, signs it and installs it next to the original.
-
-`Android 9+` `Godot` `Mobile port of GUMM`
-
-[Website](https://dinocdx.github.io/GUMMM/) · [Download](https://github.com/DinoCDX/GUMMM/releases/latest) · [GitHub](https://github.com/DinoCDX/GUMMM)
-
-<br>
-
 <img align="right" src="assets/minigames-ahoy.png" width="72" alt="Minigames Ahoy! icon">
 
 ### Minigames Ahoy!
