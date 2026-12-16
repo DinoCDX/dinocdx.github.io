@@ -189,7 +189,6 @@ html[data-theme=light] #mode svg{transform:rotate(180deg)}
 .post h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.1;font-weight:900;letter-spacing:-.03em;margin:0 0 32px}
 .post-body>*{max-width:100%}
 .post-body h2{font-size:1.6rem;margin:40px 0 14px}
-.post-body p,.post-body li{font-size:1.08rem}
 .post-body p{margin-bottom:16px}
 .post-body ul,.post-body ol{margin:0 0 16px 22px}
 .post-body li{margin-bottom:6px}
@@ -214,3 +213,7 @@ html[data-theme=light] #mode svg{transform:rotate(180deg)}
 .post-body table{width:100%;margin:0 0 20px;border-collapse:collapse;font-size:.95rem}
 .post-body th,.post-body td{padding:10px 12px;text-align:left;border-bottom:1px solid color-mix(in srgb,var(--on-surface) 15%,transparent)}
 .post-body .footnotes{margin-top:40px;color:var(--variant);font-size:.875rem}
+.post-head{position:relative}
+.post-head::before{content:"";position:absolute;z-index:-1;right:-24px;top:-40px;width:160px;height:160px;background:var(--pc);opacity:.5;border-radius:34% 66% 58% 42%/52% 40% 60% 48%;animation:morph 11s ease-in-out infinite;pointer-events:none}
+.post .lead{margin:-8px 0 0}
+.post .wave{margin:24px 0 32px}

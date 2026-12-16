@@ -6,7 +6,9 @@ layout: default
 <header class="post-head">
 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
 <h1>{{ page.title }}</h1>
+<p class="lead">{{ page.description }}</p>
 </header>
+<div class="wave" aria-hidden="true"></div>
 <div class="post-body">
 {{ content }}
 </div>
