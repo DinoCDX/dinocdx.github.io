@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% if page.title %}{{ page.title }} | {% endif %}DinoCDX</title>
+<meta name="description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta name="theme-color" content="#8f78f0">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="DinoCDX">
+<meta property="og:title" content="{{ page.title | default: 'DinoCDX' | escape }}">
+<meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/og-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/jpeg" href="/assets/favicon.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700;900&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<script>
+(function(){
+var d=document.documentElement,t=null;
+try{t=localStorage.getItem('mode')}catch(e){}
+if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+d.dataset.theme=t;d.classList.add('js');
+})();
+</script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+<a class="mark" href="/" aria-label="DinoCDX home"><img src="/assets/favicon.jpg" alt=""></a>
+<nav aria-label="Main"><a href="/portfolio/">Portfolio</a><a href="/blog/"{% if page.url == '/blog/' or page.layout == 'post' %} aria-current="page"{% endif %}>Blog</a></nav>
+<button class="icon" id="mode" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.4A5.5 5.5 0 0 1 13.4 3.1C13 3 12.5 3 12 3z"/></svg></button>
+</header>
+<main id="main" class="post-main">
+{{ content }}
+</main>
+<footer class="foot"><p><a href="/">Home</a> · <a href="/portfolio/">Portfolio</a> · <a href="/blog/">Blog</a> · <a href="mailto:dinocdxreal@gmail.com">dinocdxreal@gmail.com</a></p></footer>
+<script src="/theme.js"></script>
+</body>
+</html>
