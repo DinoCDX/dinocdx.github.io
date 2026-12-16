@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blog | DinoCDX</title>
+<meta name="description" content="Notes from DinoCDX on Android apps, Discord bots and the projects in between.">
+<link rel="canonical" href="https://dinocdx.github.io/blog/">
+<meta name="theme-color" content="#8f78f0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DinoCDX">
+<meta property="og:title" content="Blog | DinoCDX">
+<meta property="og:url" content="https://dinocdx.github.io/blog/">
+<meta property="og:image" content="https://dinocdx.github.io/assets/og-banner.png">
+<link rel="icon" type="image/jpeg" href="/assets/favicon.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700;900&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<script>
+(function(){
+var d=document.documentElement,t=null;
+try{t=localStorage.getItem('mode')}catch(e){}
+if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+d.dataset.theme=t;d.classList.add('js');
+})();
+</script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+<a class="mark" href="/" aria-label="DinoCDX home"><img src="/assets/favicon.jpg" alt=""></a>
+<nav aria-label="Main"><a href="/portfolio/">Portfolio</a><a href="/blog/" aria-current="page">Blog</a></nav>
+<button class="icon" id="mode" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.4A5.5 5.5 0 0 1 13.4 3.1C13 3 12.5 3 12 3z"/></svg></button>
+</header>
+<main id="main" class="post-main">
+<section class="hero hero-sm">
+<div>
+<span class="eyebrow">Blog</span>
+<h1>Notes from the <span class="nm">workbench</span>.</h1>
+<p>Short posts about the apps and bots I'm building, what broke, and what I'd do differently.</p>
+</div>
+</section>
+<div class="wave" aria-hidden="true"></div>
+<div class="posts">
+<article class="card c1">
+<span class="eyebrow">16 Dec 2026</span>
+<h3><a href="/blog/hello-world/">Hello, world</a></h3>
+<p>Sample post to show the layout. Replace it with your own first post.</p>
+<div class="row"><a class="btn tonal" href="/blog/hello-world/">Read post</a></div>
+</article>
+</div>
+</main>
+<footer class="foot"><p><a href="/">Home</a> · <a href="/portfolio/">Portfolio</a> · <a href="mailto:dinocdxreal@gmail.com">dinocdxreal@gmail.com</a></p></footer>
+<script src="/theme.js"></script>
+</body>
+</html>

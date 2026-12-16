@@ -173,3 +173,24 @@ html[data-theme=light] #mode svg{transform:rotate(180deg)}
 .skip:focus{top:calc(8px + env(safe-area-inset-top))}
 .nf{min-height:70vh;display:grid;align-content:center;justify-items:start;gap:8px}
 .nf h1{font-size:clamp(4rem,22vw,9rem);line-height:1;font-weight:900;letter-spacing:-.03em;color:var(--primary)}
+
+/* Landing and blog additions (same tokens, shapes and motion as the portfolio) */
+.hero-sm{padding:40px 0 8px}
+.hero-sm h1{font-size:clamp(2.2rem,8vw,4rem)}
+.landing,.posts{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-bottom:24px}
+.landing .card h3,.posts .card h3{font-size:1.75rem}
+.landing .card h3,.posts .card h3 a{text-decoration:none}
+.posts .card h3 a{color:inherit}
+.posts .card .btn{align-self:flex-start}
+.landing .card .logo span{font-size:2rem}
+.post-main{padding-top:8px}
+.post{max-width:68ch;margin:0 auto;padding:16px 0 40px}
+.post .back{display:block;margin-bottom:24px;color:var(--primary);font-weight:500;text-decoration:none}
+.post h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.1;font-weight:900;letter-spacing:-.03em;margin:0 0 20px}
+.post h2{font-size:1.6rem;margin:40px 0 14px}
+.post p,.post li{font-size:1.08rem;color:var(--on-surface)}
+.post p{margin-bottom:16px}
+.post ul{margin:0 0 16px 22px}
+.post li{margin-bottom:6px}
+.post .note{padding:12px 16px;border-radius:20px;background:var(--s-high);color:var(--variant);font-size:.95rem}
+.post a:not(.back){color:var(--primary)}
