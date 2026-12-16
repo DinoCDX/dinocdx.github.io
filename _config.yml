@@ -1,0 +1,28 @@
+title: DinoCDX
+description: Android apps, Discord bots and whatever I'm learning.
+url: "https://dinocdx.github.io"
+baseurl: ""
+lang: en
+
+markdown: kramdown
+kramdown:
+  auto_ids: true
+  syntax_highlighter: rouge
+highlighter: rouge
+
+permalink: /blog/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
